@@ -1,0 +1,38 @@
+Dual License Structure for Comuni (itadatasets/comuni)
+======================================================
+
+1. CODE & TESTS (MIT License)
+----------------------------
+Copyright (c) 2026 Lyubomyr Malay
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. DATA FILES (CC-BY 4.0 / Upstream Open Data Licenses)
+-------------------------------------------------------
+- Official public administration files (`data/comuni.parquet`, `data/comuni.csv`,
+  `data/comuni_history.parquet`) integrate official datasets and registries
+  published by ISTAT, MEF, Ministero dell'Interno (DAIT), MIM, Ministero della
+  Salute, Dipartimento della Protezione Civile, MiC (ICCU), AgID (IPA), and
+  Agenzia delle Entrate & ISTAT (ANNCSU), under Creative Commons Attribution 4.0
+  (CC-BY 4.0), CC0 1.0, or Italian Open Data License v2.0 (IODL 2.0). Per-column
+  provenance is documented in `metadata.json`.
+- Community-enriched fields in `data/comuni_enriched.parquet`,
+  `data/comuni_enriched.csv`, and `data/comuni_history_enriched.parquet`
+  include identifiers from Wikidata (CC0 1.0) and Wikipedia / Wikimedia Commons
+  (CC BY-SA 4.0 / Public Domain).

@@ -1,0 +1,2692 @@
+{
+  "profile": "tabular-data-package",
+  "name": "comuni",
+  "title": "Comuni",
+  "version": "2026.12.0",
+  "description": "Dataset of Italian municipalities (1948–2026) integrating official Italian public administration registries (ISTAT, MEF, Ministero dell'Interno DAIT, MIM, Ministero della Salute, Dipartimento della Protezione Civile, MiC ICCU, AgID, IPA, Agenzia delle Entrate, ANNCSU) and canonical open identifiers.",
+  "homepage": "https://github.com/itadatasets/comuni",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ISTAT — SITUAS — Unità amministrative: elenco dei comuni (pfun=61) (reportspooljson?pfun=61&pdata=01/12/2026)",
+      "path": "https://situas-servizi.istat.it/publish/reportspooljson?pfun=61&pdata=01/12/2026"
+    },
+    {
+      "title": "ISTAT — SITUAS — Variazioni amministrative e territoriali dei comuni (reportspooljson?pfun=62)",
+      "path": "https://situas.istat.it/"
+    },
+    {
+      "title": "ISTAT — Codici statistici delle unità amministrative territoriali (Elenco-comuni-italiani.xlsx)",
+      "path": "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.xlsx"
+    },
+    {
+      "title": "ISTAT — Confini delle unità amministrative a fini statistici al 01/01/2026 (Com01012026_WGS84.shp)",
+      "path": "https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/"
+    },
+    {
+      "title": "ISTAT — SITUAS — Caratteristiche geografiche e grado di urbanizzazione DEGURBA (pfun=73) (reportspooljson?pfun=73&pdata=01/12/2026)",
+      "path": "https://situas-servizi.istat.it/publish/reportspooljson?pfun=73&pdata=01/12/2026"
+    },
+    {
+      "title": "ISTAT — SITUAS — Aree interne SNAI 2020 e comuni montani (pfun=75) (reportspooljson?pfun=75&pdata=01/12/2026)",
+      "path": "https://situas-servizi.istat.it/publish/reportspooljson?pfun=75&pdata=01/12/2026"
+    },
+    {
+      "title": "Dipartimento della Protezione Civile — Classificazione sismica dei comuni italiani (classificazione-sismica-aggiornata-maggio-2025.csv)",
+      "path": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/"
+    },
+    {
+      "title": "ISTAT — SITUAS — Dimensione demografica e superficie territoriale (pfun=74) (reportspooljson?pfun=74&pdata=01/12/2026)",
+      "path": "https://situas-servizi.istat.it/publish/reportspooljson?pfun=74&pdata=01/12/2026"
+    },
+    {
+      "title": "ISTAT — Popolazione residente per età e sesso al 1° gennaio 2026 (POSAS) (POSAS_2026_it_Comuni.csv)",
+      "path": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"
+    },
+    {
+      "title": "ISTAT — Popolazione straniera residente al 1° gennaio 2026 (STRASA) (STRASA_2026_it_Comuni.csv)",
+      "path": "https://demo.istat.it/data/strasa/STRASA_2026_it_Comuni.zip"
+    },
+    {
+      "title": "MEF — Dipartimento delle Finanze — Redditi e principali variabili IRPEF su base comunale (Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.csv)",
+      "path": "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip"
+    },
+    {
+      "title": "Ministero dell'Istruzione e del Merito — Informazioni anagrafiche scuole statali e paritarie (DS0400 / DS0410) (SCUANAGRAFESTAT20252620250901.csv, SCUANAGRAFEPAR20252620250901.csv)",
+      "path": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?datasetId=DS0400SCUANAGRAFESTAT"
+    },
+    {
+      "title": "Ministero della Salute — Farmacie (FRM_FARMA_5_20260605.csv)",
+      "path": "https://www.dati.salute.gov.it/it/dataset/farmacie/"
+    },
+    {
+      "title": "Ministero della Salute — Parafarmacie (FRM_PFARMA_7_20260605.csv)",
+      "path": "https://www.dati.salute.gov.it/it/dataset/parafarmacie/"
+    },
+    {
+      "title": "MiC — ICCU — Anagrafe delle Biblioteche Italiane — Open Data (biblioteche.json (opendata.zip))",
+      "path": "https://opendata.anagrafe.iccu.sbn.it/opendata.zip"
+    },
+    {
+      "title": "ISTAT — Rilevazione degli incidenti stradali con lesioni alle persone (INCSTRAD_Microdati_2024.txt)",
+      "path": "https://www.istat.it/microdati/rilevazione-degli-incidenti-stradali-con-lesioni-alle-persone/"
+    },
+    {
+      "title": "Agenzia delle Entrate & ISTAT — Archivio Nazionale dei Numeri Civici delle Strade Urbane (ANNCSU) (INDIR_ITA_20260504.csv)",
+      "path": "https://www.anncsu.gov.it/"
+    },
+    {
+      "title": "AgID — Indice dei Domicili Digitali della Pubblica Amministrazione — Enti (IPA) (enti.xlsx)",
+      "path": "https://indicepa.gov.it/ipa-dati/dataset/enti/resource/d09adf99-dc10-4349-8c53-27b1e5aa97b6"
+    },
+    {
+      "title": "Ministero dell'Interno — DAIT — Anagrafe degli Amministratori Comunali — elenco completo Italia (ammcom.csv)",
+      "path": "https://dait.interno.gov.it/documenti/ammcom.csv"
+    },
+    {
+      "title": "Wikimedia Foundation — Wikidata Query Service (SPARQL) (sparql)",
+      "path": "https://query.wikidata.org/"
+    },
+    {
+      "title": "Wikimedia Foundation — Wikipedia in italiano — MediaWiki Action API (w/api.php)",
+      "path": "https://it.wikipedia.org/w/api.php"
+    },
+    {
+      "title": "Wikimedia Foundation — Wikimedia Commons / it.wikipedia — MediaWiki File API (w/api.php)",
+      "path": "https://commons.wikimedia.org/w/api.php"
+    }
+  ],
+  "resources": [
+    {
+      "name": "comuni-csv",
+      "path": "data/comuni.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 5004096,
+      "hash": "sha256:8445ca70f75c2b5f5ff5a43e0add98c28bb09e93171e7639863d8abd949acd79",
+      "schema": {
+        "fields": [
+          {
+            "name": "municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT municipality code (primary key)"
+          },
+          {
+            "name": "municipality_cadastral_code",
+            "type": "string",
+            "description": "4-character Belfiore cadastral code"
+          },
+          {
+            "name": "tax_code",
+            "type": "string",
+            "description": "11-digit municipal tax code (Codice Fiscale)"
+          },
+          {
+            "name": "ipa_code",
+            "type": "string",
+            "description": "AgID IPA entity code (e.g., c_g702)"
+          },
+          {
+            "name": "municipality_name",
+            "type": "string",
+            "description": "Official Italian municipality name"
+          },
+          {
+            "name": "municipality_name_full",
+            "type": "string",
+            "description": "Official full name including bilingual form"
+          },
+          {
+            "name": "municipality_name_alt",
+            "type": "string",
+            "description": "Official name in the co-official secondary language"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "description": "True if active on 2026-12-01; False if dissolved, merged, or renumbered"
+          },
+          {
+            "name": "first_seen_year",
+            "type": "integer",
+            "description": "First year present in annual SITUAS snapshots (from 1948)"
+          },
+          {
+            "name": "last_seen_year",
+            "type": "integer",
+            "description": "Last year present in annual SITUAS snapshots (up to 2026)"
+          },
+          {
+            "name": "year_suppressed",
+            "type": "integer",
+            "description": "Year the code ceased to be active (null if active)"
+          },
+          {
+            "name": "suppression_reason",
+            "type": "string",
+            "description": "ISTAT variation type (e.g., ES-Estinzione, RN-Rinumerazione)"
+          },
+          {
+            "name": "absorbing_municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT code of the successor/absorbing municipality"
+          },
+          {
+            "name": "absorbing_municipality_name",
+            "type": "string",
+            "description": "Name of the successor/absorbing municipality"
+          },
+          {
+            "name": "region_id",
+            "type": "string",
+            "description": "2-digit ISTAT region code (01–20)"
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "Official ISTAT region name"
+          },
+          {
+            "name": "macro_region_code",
+            "type": "string",
+            "description": "ISTAT geographical macro-region code (1–5)"
+          },
+          {
+            "name": "macro_region",
+            "type": "string",
+            "description": "ISTAT geographical macro-region name"
+          },
+          {
+            "name": "uts_code",
+            "type": "string",
+            "description": "3-digit ISTAT supra-municipal territorial unit code (UTS)"
+          },
+          {
+            "name": "province_id",
+            "type": "string",
+            "description": "3-digit historical ISTAT province code"
+          },
+          {
+            "name": "province_name",
+            "type": "string",
+            "description": "Province, metropolitan city, or free municipal consortium name"
+          },
+          {
+            "name": "province_plate_number",
+            "type": "string",
+            "description": "Provincial vehicle plate code (e.g., PI, MI, RM)"
+          },
+          {
+            "name": "is_provincial_capital",
+            "type": "boolean",
+            "description": "True if provincial or metropolitan capital"
+          },
+          {
+            "name": "nuts1_code",
+            "type": "string",
+            "description": "Eurostat NUTS-1 (2024) code"
+          },
+          {
+            "name": "nuts2_code",
+            "type": "string",
+            "description": "Eurostat NUTS-2 (2024) code"
+          },
+          {
+            "name": "nuts3_code",
+            "type": "string",
+            "description": "Eurostat NUTS-3 (2024) code"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid latitude"
+          },
+          {
+            "name": "bbox_min_lon",
+            "type": "number",
+            "description": "Minimum WGS84 longitude of bounding box (West)"
+          },
+          {
+            "name": "bbox_min_lat",
+            "type": "number",
+            "description": "Minimum WGS84 latitude of bounding box (South)"
+          },
+          {
+            "name": "bbox_max_lon",
+            "type": "number",
+            "description": "Maximum WGS84 longitude of bounding box (East)"
+          },
+          {
+            "name": "bbox_max_lat",
+            "type": "number",
+            "description": "Maximum WGS84 latitude of bounding box (North)"
+          },
+          {
+            "name": "degurba_code",
+            "type": "string",
+            "description": "Eurostat DEGURBA code (1=Cities, 2=Towns/suburbs, 3=Rural)"
+          },
+          {
+            "name": "degurba_label",
+            "type": "string",
+            "description": "Eurostat DEGURBA classification label"
+          },
+          {
+            "name": "altimetric_zone_code",
+            "type": "string",
+            "description": "ISTAT altimetric zone code (1–5)"
+          },
+          {
+            "name": "altitude_m",
+            "type": "integer",
+            "description": "Elevation of the municipal center (meters a.s.l.)"
+          },
+          {
+            "name": "is_coastal",
+            "type": "boolean",
+            "description": "True if coastal municipality (COM_LIT=1)"
+          },
+          {
+            "name": "is_island",
+            "type": "boolean",
+            "description": "True if island municipality (COM_ISO=1)"
+          },
+          {
+            "name": "coastal_zone_code",
+            "type": "string",
+            "description": "Eurostat/ISTAT coastal zone code"
+          },
+          {
+            "name": "snai_code",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class (A–F)"
+          },
+          {
+            "name": "snai_label",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class description"
+          },
+          {
+            "name": "is_internal_area",
+            "type": "boolean",
+            "description": "True if classified as SNAI Inner Area (classes D, E, F)"
+          },
+          {
+            "name": "is_mountain_municipality",
+            "type": "boolean",
+            "description": "True if classified as mountain municipality (ZONE_MONTANE_2014=1)"
+          },
+          {
+            "name": "seismic_zone",
+            "type": "string",
+            "description": "Official DPC seismic risk zone (1–4)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Municipal surface area (km²)"
+          },
+          {
+            "name": "legal_population",
+            "type": "integer",
+            "description": "Legal population from latest Permanent Census"
+          },
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census reference year (2021)"
+          },
+          {
+            "name": "resident_population",
+            "type": "integer",
+            "description": "Resident population as of January 1, 2026"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Reference year of resident_population (2026)"
+          },
+          {
+            "name": "population_density_km2",
+            "type": "number",
+            "description": "Population density (2026 residents per km²)"
+          },
+          {
+            "name": "mean_age",
+            "type": "number",
+            "description": "Mean age of resident population on 2026-01-01 (years)"
+          },
+          {
+            "name": "aging_index",
+            "type": "number",
+            "description": "Aging index on 2026-01-01 (65+ per 100 residents aged 0–14)"
+          },
+          {
+            "name": "foreign_residents",
+            "type": "integer",
+            "description": "Foreign resident population on 2026-01-01"
+          },
+          {
+            "name": "foreign_residents_pct",
+            "type": "number",
+            "description": "Foreign residents share of 2026 resident population (%)"
+          },
+          {
+            "name": "irpef_year",
+            "type": "integer",
+            "description": "IRPEF release year (2024 filings, 2023 tax year)"
+          },
+          {
+            "name": "irpef_taxpayers",
+            "type": "integer",
+            "description": "Number of IRPEF taxpayers"
+          },
+          {
+            "name": "irpef_taxable_income_eur",
+            "type": "integer",
+            "description": "Total declared IRPEF taxable income (EUR)"
+          },
+          {
+            "name": "irpef_avg_income_eur",
+            "type": "number",
+            "description": "Mean IRPEF taxable income per taxpayer (EUR)"
+          },
+          {
+            "name": "schools_count",
+            "type": "integer",
+            "description": "Active public and private schools (all levels)"
+          },
+          {
+            "name": "high_schools_count",
+            "type": "integer",
+            "description": "Active upper secondary schools"
+          },
+          {
+            "name": "pharmacies_count",
+            "type": "integer",
+            "description": "Active pharmacies (validity open)"
+          },
+          {
+            "name": "parapharmacies_count",
+            "type": "integer",
+            "description": "Active parapharmacies (validity open)"
+          },
+          {
+            "name": "libraries_count",
+            "type": "integer",
+            "description": "Libraries in the National Library Registry (ICCU)"
+          },
+          {
+            "name": "road_accidents_2024",
+            "type": "integer",
+            "description": "Road traffic accidents with injuries (2024)"
+          },
+          {
+            "name": "road_accidents_injured_2024",
+            "type": "integer",
+            "description": "Injured persons in road traffic accidents (2024)"
+          },
+          {
+            "name": "road_accidents_deaths_2024",
+            "type": "integer",
+            "description": "Fatalities within 30 days in road traffic accidents (2024)"
+          },
+          {
+            "name": "streets_count",
+            "type": "integer",
+            "description": "Distinct official street names (odonimi)"
+          },
+          {
+            "name": "addresses_count",
+            "type": "integer",
+            "description": "Total geocoded civic house numbers"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "5-digit postal code (CAP)"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Official institutional HTTPS website URL"
+          },
+          {
+            "name": "pec",
+            "type": "string",
+            "description": "Official Certified Electronic Mail (PEC) address"
+          },
+          {
+            "name": "mayor_first_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner first name"
+          },
+          {
+            "name": "mayor_last_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner last name"
+          },
+          {
+            "name": "mayor_gender",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner gender (M/F)"
+          },
+          {
+            "name": "mayor_birth_date",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner birth date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_election_date",
+            "type": "string",
+            "description": "Election or appointment date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_party",
+            "type": "string",
+            "description": "Supporting electoral list, party, or coalition"
+          },
+          {
+            "name": "mayor_role",
+            "type": "string",
+            "description": "Office title (Sindaco, Commissario Straordinario, etc.)"
+          },
+          {
+            "name": "mayor_education_level",
+            "type": "string",
+            "description": "Declared educational attainment"
+          },
+          {
+            "name": "mayor_profession",
+            "type": "string",
+            "description": "Declared profession"
+          }
+        ],
+        "primaryKey": [
+          "municipality_id"
+        ]
+      }
+    },
+    {
+      "name": "comuni-parquet",
+      "path": "data/comuni.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "encoding": "utf-8",
+      "bytes": 2000739,
+      "hash": "sha256:a5a0dad305da38427b272b8085ea67829ebe1b49b4a12515c414f211ae2379b6",
+      "schema": {
+        "fields": [
+          {
+            "name": "municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT municipality code (primary key)"
+          },
+          {
+            "name": "municipality_cadastral_code",
+            "type": "string",
+            "description": "4-character Belfiore cadastral code"
+          },
+          {
+            "name": "tax_code",
+            "type": "string",
+            "description": "11-digit municipal tax code (Codice Fiscale)"
+          },
+          {
+            "name": "ipa_code",
+            "type": "string",
+            "description": "AgID IPA entity code (e.g., c_g702)"
+          },
+          {
+            "name": "municipality_name",
+            "type": "string",
+            "description": "Official Italian municipality name"
+          },
+          {
+            "name": "municipality_name_full",
+            "type": "string",
+            "description": "Official full name including bilingual form"
+          },
+          {
+            "name": "municipality_name_alt",
+            "type": "string",
+            "description": "Official name in the co-official secondary language"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "description": "True if active on 2026-12-01; False if dissolved, merged, or renumbered"
+          },
+          {
+            "name": "first_seen_year",
+            "type": "integer",
+            "description": "First year present in annual SITUAS snapshots (from 1948)"
+          },
+          {
+            "name": "last_seen_year",
+            "type": "integer",
+            "description": "Last year present in annual SITUAS snapshots (up to 2026)"
+          },
+          {
+            "name": "year_suppressed",
+            "type": "integer",
+            "description": "Year the code ceased to be active (null if active)"
+          },
+          {
+            "name": "suppression_reason",
+            "type": "string",
+            "description": "ISTAT variation type (e.g., ES-Estinzione, RN-Rinumerazione)"
+          },
+          {
+            "name": "absorbing_municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT code of the successor/absorbing municipality"
+          },
+          {
+            "name": "absorbing_municipality_name",
+            "type": "string",
+            "description": "Name of the successor/absorbing municipality"
+          },
+          {
+            "name": "region_id",
+            "type": "string",
+            "description": "2-digit ISTAT region code (01–20)"
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "Official ISTAT region name"
+          },
+          {
+            "name": "macro_region_code",
+            "type": "string",
+            "description": "ISTAT geographical macro-region code (1–5)"
+          },
+          {
+            "name": "macro_region",
+            "type": "string",
+            "description": "ISTAT geographical macro-region name"
+          },
+          {
+            "name": "uts_code",
+            "type": "string",
+            "description": "3-digit ISTAT supra-municipal territorial unit code (UTS)"
+          },
+          {
+            "name": "province_id",
+            "type": "string",
+            "description": "3-digit historical ISTAT province code"
+          },
+          {
+            "name": "province_name",
+            "type": "string",
+            "description": "Province, metropolitan city, or free municipal consortium name"
+          },
+          {
+            "name": "province_plate_number",
+            "type": "string",
+            "description": "Provincial vehicle plate code (e.g., PI, MI, RM)"
+          },
+          {
+            "name": "is_provincial_capital",
+            "type": "boolean",
+            "description": "True if provincial or metropolitan capital"
+          },
+          {
+            "name": "nuts1_code",
+            "type": "string",
+            "description": "Eurostat NUTS-1 (2024) code"
+          },
+          {
+            "name": "nuts2_code",
+            "type": "string",
+            "description": "Eurostat NUTS-2 (2024) code"
+          },
+          {
+            "name": "nuts3_code",
+            "type": "string",
+            "description": "Eurostat NUTS-3 (2024) code"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid latitude"
+          },
+          {
+            "name": "bbox_min_lon",
+            "type": "number",
+            "description": "Minimum WGS84 longitude of bounding box (West)"
+          },
+          {
+            "name": "bbox_min_lat",
+            "type": "number",
+            "description": "Minimum WGS84 latitude of bounding box (South)"
+          },
+          {
+            "name": "bbox_max_lon",
+            "type": "number",
+            "description": "Maximum WGS84 longitude of bounding box (East)"
+          },
+          {
+            "name": "bbox_max_lat",
+            "type": "number",
+            "description": "Maximum WGS84 latitude of bounding box (North)"
+          },
+          {
+            "name": "degurba_code",
+            "type": "string",
+            "description": "Eurostat DEGURBA code (1=Cities, 2=Towns/suburbs, 3=Rural)"
+          },
+          {
+            "name": "degurba_label",
+            "type": "string",
+            "description": "Eurostat DEGURBA classification label"
+          },
+          {
+            "name": "altimetric_zone_code",
+            "type": "string",
+            "description": "ISTAT altimetric zone code (1–5)"
+          },
+          {
+            "name": "altitude_m",
+            "type": "integer",
+            "description": "Elevation of the municipal center (meters a.s.l.)"
+          },
+          {
+            "name": "is_coastal",
+            "type": "boolean",
+            "description": "True if coastal municipality (COM_LIT=1)"
+          },
+          {
+            "name": "is_island",
+            "type": "boolean",
+            "description": "True if island municipality (COM_ISO=1)"
+          },
+          {
+            "name": "coastal_zone_code",
+            "type": "string",
+            "description": "Eurostat/ISTAT coastal zone code"
+          },
+          {
+            "name": "snai_code",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class (A–F)"
+          },
+          {
+            "name": "snai_label",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class description"
+          },
+          {
+            "name": "is_internal_area",
+            "type": "boolean",
+            "description": "True if classified as SNAI Inner Area (classes D, E, F)"
+          },
+          {
+            "name": "is_mountain_municipality",
+            "type": "boolean",
+            "description": "True if classified as mountain municipality (ZONE_MONTANE_2014=1)"
+          },
+          {
+            "name": "seismic_zone",
+            "type": "string",
+            "description": "Official DPC seismic risk zone (1–4)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Municipal surface area (km²)"
+          },
+          {
+            "name": "legal_population",
+            "type": "integer",
+            "description": "Legal population from latest Permanent Census"
+          },
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census reference year (2021)"
+          },
+          {
+            "name": "resident_population",
+            "type": "integer",
+            "description": "Resident population as of January 1, 2026"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Reference year of resident_population (2026)"
+          },
+          {
+            "name": "population_density_km2",
+            "type": "number",
+            "description": "Population density (2026 residents per km²)"
+          },
+          {
+            "name": "mean_age",
+            "type": "number",
+            "description": "Mean age of resident population on 2026-01-01 (years)"
+          },
+          {
+            "name": "aging_index",
+            "type": "number",
+            "description": "Aging index on 2026-01-01 (65+ per 100 residents aged 0–14)"
+          },
+          {
+            "name": "foreign_residents",
+            "type": "integer",
+            "description": "Foreign resident population on 2026-01-01"
+          },
+          {
+            "name": "foreign_residents_pct",
+            "type": "number",
+            "description": "Foreign residents share of 2026 resident population (%)"
+          },
+          {
+            "name": "irpef_year",
+            "type": "integer",
+            "description": "IRPEF release year (2024 filings, 2023 tax year)"
+          },
+          {
+            "name": "irpef_taxpayers",
+            "type": "integer",
+            "description": "Number of IRPEF taxpayers"
+          },
+          {
+            "name": "irpef_taxable_income_eur",
+            "type": "integer",
+            "description": "Total declared IRPEF taxable income (EUR)"
+          },
+          {
+            "name": "irpef_avg_income_eur",
+            "type": "number",
+            "description": "Mean IRPEF taxable income per taxpayer (EUR)"
+          },
+          {
+            "name": "schools_count",
+            "type": "integer",
+            "description": "Active public and private schools (all levels)"
+          },
+          {
+            "name": "high_schools_count",
+            "type": "integer",
+            "description": "Active upper secondary schools"
+          },
+          {
+            "name": "pharmacies_count",
+            "type": "integer",
+            "description": "Active pharmacies (validity open)"
+          },
+          {
+            "name": "parapharmacies_count",
+            "type": "integer",
+            "description": "Active parapharmacies (validity open)"
+          },
+          {
+            "name": "libraries_count",
+            "type": "integer",
+            "description": "Libraries in the National Library Registry (ICCU)"
+          },
+          {
+            "name": "road_accidents_2024",
+            "type": "integer",
+            "description": "Road traffic accidents with injuries (2024)"
+          },
+          {
+            "name": "road_accidents_injured_2024",
+            "type": "integer",
+            "description": "Injured persons in road traffic accidents (2024)"
+          },
+          {
+            "name": "road_accidents_deaths_2024",
+            "type": "integer",
+            "description": "Fatalities within 30 days in road traffic accidents (2024)"
+          },
+          {
+            "name": "streets_count",
+            "type": "integer",
+            "description": "Distinct official street names (odonimi)"
+          },
+          {
+            "name": "addresses_count",
+            "type": "integer",
+            "description": "Total geocoded civic house numbers"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "5-digit postal code (CAP)"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Official institutional HTTPS website URL"
+          },
+          {
+            "name": "pec",
+            "type": "string",
+            "description": "Official Certified Electronic Mail (PEC) address"
+          },
+          {
+            "name": "mayor_first_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner first name"
+          },
+          {
+            "name": "mayor_last_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner last name"
+          },
+          {
+            "name": "mayor_gender",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner gender (M/F)"
+          },
+          {
+            "name": "mayor_birth_date",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner birth date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_election_date",
+            "type": "string",
+            "description": "Election or appointment date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_party",
+            "type": "string",
+            "description": "Supporting electoral list, party, or coalition"
+          },
+          {
+            "name": "mayor_role",
+            "type": "string",
+            "description": "Office title (Sindaco, Commissario Straordinario, etc.)"
+          },
+          {
+            "name": "mayor_education_level",
+            "type": "string",
+            "description": "Declared educational attainment"
+          },
+          {
+            "name": "mayor_profession",
+            "type": "string",
+            "description": "Declared profession"
+          }
+        ],
+        "primaryKey": [
+          "municipality_id"
+        ]
+      }
+    },
+    {
+      "name": "comuni-enriched-csv",
+      "path": "data/comuni_enriched.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 5373995,
+      "hash": "sha256:899b3fa9b69b8f5d503251f9fbb0398fbe12267eeb1fe262a71e6b0063f7ef48",
+      "schema": {
+        "fields": [
+          {
+            "name": "municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT municipality code (primary key)"
+          },
+          {
+            "name": "municipality_cadastral_code",
+            "type": "string",
+            "description": "4-character Belfiore cadastral code"
+          },
+          {
+            "name": "tax_code",
+            "type": "string",
+            "description": "11-digit municipal tax code (Codice Fiscale)"
+          },
+          {
+            "name": "ipa_code",
+            "type": "string",
+            "description": "AgID IPA entity code (e.g., c_g702)"
+          },
+          {
+            "name": "municipality_name",
+            "type": "string",
+            "description": "Official Italian municipality name"
+          },
+          {
+            "name": "municipality_name_full",
+            "type": "string",
+            "description": "Official full name including bilingual form"
+          },
+          {
+            "name": "municipality_name_alt",
+            "type": "string",
+            "description": "Official name in the co-official secondary language"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "description": "True if active on 2026-12-01; False if dissolved, merged, or renumbered"
+          },
+          {
+            "name": "first_seen_year",
+            "type": "integer",
+            "description": "First year present in annual SITUAS snapshots (from 1948)"
+          },
+          {
+            "name": "last_seen_year",
+            "type": "integer",
+            "description": "Last year present in annual SITUAS snapshots (up to 2026)"
+          },
+          {
+            "name": "year_suppressed",
+            "type": "integer",
+            "description": "Year the code ceased to be active (null if active)"
+          },
+          {
+            "name": "suppression_reason",
+            "type": "string",
+            "description": "ISTAT variation type (e.g., ES-Estinzione, RN-Rinumerazione)"
+          },
+          {
+            "name": "absorbing_municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT code of the successor/absorbing municipality"
+          },
+          {
+            "name": "absorbing_municipality_name",
+            "type": "string",
+            "description": "Name of the successor/absorbing municipality"
+          },
+          {
+            "name": "region_id",
+            "type": "string",
+            "description": "2-digit ISTAT region code (01–20)"
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "Official ISTAT region name"
+          },
+          {
+            "name": "macro_region_code",
+            "type": "string",
+            "description": "ISTAT geographical macro-region code (1–5)"
+          },
+          {
+            "name": "macro_region",
+            "type": "string",
+            "description": "ISTAT geographical macro-region name"
+          },
+          {
+            "name": "uts_code",
+            "type": "string",
+            "description": "3-digit ISTAT supra-municipal territorial unit code (UTS)"
+          },
+          {
+            "name": "province_id",
+            "type": "string",
+            "description": "3-digit historical ISTAT province code"
+          },
+          {
+            "name": "province_name",
+            "type": "string",
+            "description": "Province, metropolitan city, or free municipal consortium name"
+          },
+          {
+            "name": "province_plate_number",
+            "type": "string",
+            "description": "Provincial vehicle plate code (e.g., PI, MI, RM)"
+          },
+          {
+            "name": "is_provincial_capital",
+            "type": "boolean",
+            "description": "True if provincial or metropolitan capital"
+          },
+          {
+            "name": "nuts1_code",
+            "type": "string",
+            "description": "Eurostat NUTS-1 (2024) code"
+          },
+          {
+            "name": "nuts2_code",
+            "type": "string",
+            "description": "Eurostat NUTS-2 (2024) code"
+          },
+          {
+            "name": "nuts3_code",
+            "type": "string",
+            "description": "Eurostat NUTS-3 (2024) code"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid latitude"
+          },
+          {
+            "name": "bbox_min_lon",
+            "type": "number",
+            "description": "Minimum WGS84 longitude of bounding box (West)"
+          },
+          {
+            "name": "bbox_min_lat",
+            "type": "number",
+            "description": "Minimum WGS84 latitude of bounding box (South)"
+          },
+          {
+            "name": "bbox_max_lon",
+            "type": "number",
+            "description": "Maximum WGS84 longitude of bounding box (East)"
+          },
+          {
+            "name": "bbox_max_lat",
+            "type": "number",
+            "description": "Maximum WGS84 latitude of bounding box (North)"
+          },
+          {
+            "name": "degurba_code",
+            "type": "string",
+            "description": "Eurostat DEGURBA code (1=Cities, 2=Towns/suburbs, 3=Rural)"
+          },
+          {
+            "name": "degurba_label",
+            "type": "string",
+            "description": "Eurostat DEGURBA classification label"
+          },
+          {
+            "name": "altimetric_zone_code",
+            "type": "string",
+            "description": "ISTAT altimetric zone code (1–5)"
+          },
+          {
+            "name": "altitude_m",
+            "type": "integer",
+            "description": "Elevation of the municipal center (meters a.s.l.)"
+          },
+          {
+            "name": "is_coastal",
+            "type": "boolean",
+            "description": "True if coastal municipality (COM_LIT=1)"
+          },
+          {
+            "name": "is_island",
+            "type": "boolean",
+            "description": "True if island municipality (COM_ISO=1)"
+          },
+          {
+            "name": "coastal_zone_code",
+            "type": "string",
+            "description": "Eurostat/ISTAT coastal zone code"
+          },
+          {
+            "name": "snai_code",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class (A–F)"
+          },
+          {
+            "name": "snai_label",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class description"
+          },
+          {
+            "name": "is_internal_area",
+            "type": "boolean",
+            "description": "True if classified as SNAI Inner Area (classes D, E, F)"
+          },
+          {
+            "name": "is_mountain_municipality",
+            "type": "boolean",
+            "description": "True if classified as mountain municipality (ZONE_MONTANE_2014=1)"
+          },
+          {
+            "name": "seismic_zone",
+            "type": "string",
+            "description": "Official DPC seismic risk zone (1–4)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Municipal surface area (km²)"
+          },
+          {
+            "name": "legal_population",
+            "type": "integer",
+            "description": "Legal population from latest Permanent Census"
+          },
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census reference year (2021)"
+          },
+          {
+            "name": "resident_population",
+            "type": "integer",
+            "description": "Resident population as of January 1, 2026"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Reference year of resident_population (2026)"
+          },
+          {
+            "name": "population_density_km2",
+            "type": "number",
+            "description": "Population density (2026 residents per km²)"
+          },
+          {
+            "name": "mean_age",
+            "type": "number",
+            "description": "Mean age of resident population on 2026-01-01 (years)"
+          },
+          {
+            "name": "aging_index",
+            "type": "number",
+            "description": "Aging index on 2026-01-01 (65+ per 100 residents aged 0–14)"
+          },
+          {
+            "name": "foreign_residents",
+            "type": "integer",
+            "description": "Foreign resident population on 2026-01-01"
+          },
+          {
+            "name": "foreign_residents_pct",
+            "type": "number",
+            "description": "Foreign residents share of 2026 resident population (%)"
+          },
+          {
+            "name": "irpef_year",
+            "type": "integer",
+            "description": "IRPEF release year (2024 filings, 2023 tax year)"
+          },
+          {
+            "name": "irpef_taxpayers",
+            "type": "integer",
+            "description": "Number of IRPEF taxpayers"
+          },
+          {
+            "name": "irpef_taxable_income_eur",
+            "type": "integer",
+            "description": "Total declared IRPEF taxable income (EUR)"
+          },
+          {
+            "name": "irpef_avg_income_eur",
+            "type": "number",
+            "description": "Mean IRPEF taxable income per taxpayer (EUR)"
+          },
+          {
+            "name": "schools_count",
+            "type": "integer",
+            "description": "Active public and private schools (all levels)"
+          },
+          {
+            "name": "high_schools_count",
+            "type": "integer",
+            "description": "Active upper secondary schools"
+          },
+          {
+            "name": "pharmacies_count",
+            "type": "integer",
+            "description": "Active pharmacies (validity open)"
+          },
+          {
+            "name": "parapharmacies_count",
+            "type": "integer",
+            "description": "Active parapharmacies (validity open)"
+          },
+          {
+            "name": "libraries_count",
+            "type": "integer",
+            "description": "Libraries in the National Library Registry (ICCU)"
+          },
+          {
+            "name": "road_accidents_2024",
+            "type": "integer",
+            "description": "Road traffic accidents with injuries (2024)"
+          },
+          {
+            "name": "road_accidents_injured_2024",
+            "type": "integer",
+            "description": "Injured persons in road traffic accidents (2024)"
+          },
+          {
+            "name": "road_accidents_deaths_2024",
+            "type": "integer",
+            "description": "Fatalities within 30 days in road traffic accidents (2024)"
+          },
+          {
+            "name": "streets_count",
+            "type": "integer",
+            "description": "Distinct official street names (odonimi)"
+          },
+          {
+            "name": "addresses_count",
+            "type": "integer",
+            "description": "Total geocoded civic house numbers"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "5-digit postal code (CAP)"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Official institutional HTTPS website URL"
+          },
+          {
+            "name": "pec",
+            "type": "string",
+            "description": "Official Certified Electronic Mail (PEC) address"
+          },
+          {
+            "name": "mayor_first_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner first name"
+          },
+          {
+            "name": "mayor_last_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner last name"
+          },
+          {
+            "name": "mayor_gender",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner gender (M/F)"
+          },
+          {
+            "name": "mayor_birth_date",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner birth date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_election_date",
+            "type": "string",
+            "description": "Election or appointment date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_party",
+            "type": "string",
+            "description": "Supporting electoral list, party, or coalition"
+          },
+          {
+            "name": "mayor_role",
+            "type": "string",
+            "description": "Office title (Sindaco, Commissario Straordinario, etc.)"
+          },
+          {
+            "name": "mayor_education_level",
+            "type": "string",
+            "description": "Declared educational attainment"
+          },
+          {
+            "name": "mayor_profession",
+            "type": "string",
+            "description": "Declared profession"
+          },
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata QID (https://www.wikidata.org/wiki/$1)"
+          },
+          {
+            "name": "wikipedia_it_pageid",
+            "type": "integer",
+            "description": "Italian Wikipedia curid (https://it.wikipedia.org/?curid=$1)"
+          },
+          {
+            "name": "coat_of_arms_pageid",
+            "type": "integer",
+            "description": "Wikimedia MediaWiki File curid for coat of arms"
+          },
+          {
+            "name": "coat_of_arms_wiki_site",
+            "type": "string",
+            "description": "Wikimedia site for coat_of_arms_pageid (commons | itwiki)"
+          },
+          {
+            "name": "phone_prefix",
+            "type": "string",
+            "description": "Local landline dialing prefix (e.g., 050)"
+          },
+          {
+            "name": "patron_saint",
+            "type": "string",
+            "description": "Patron saint of the municipality (Italian label)"
+          }
+        ],
+        "primaryKey": [
+          "municipality_id"
+        ]
+      }
+    },
+    {
+      "name": "comuni-enriched-parquet",
+      "path": "data/comuni_enriched.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "encoding": "utf-8",
+      "bytes": 2180872,
+      "hash": "sha256:1cc0f7d1f346b1093c406c63ab08df49173fa013d3cfb089818d66cddc07b609",
+      "schema": {
+        "fields": [
+          {
+            "name": "municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT municipality code (primary key)"
+          },
+          {
+            "name": "municipality_cadastral_code",
+            "type": "string",
+            "description": "4-character Belfiore cadastral code"
+          },
+          {
+            "name": "tax_code",
+            "type": "string",
+            "description": "11-digit municipal tax code (Codice Fiscale)"
+          },
+          {
+            "name": "ipa_code",
+            "type": "string",
+            "description": "AgID IPA entity code (e.g., c_g702)"
+          },
+          {
+            "name": "municipality_name",
+            "type": "string",
+            "description": "Official Italian municipality name"
+          },
+          {
+            "name": "municipality_name_full",
+            "type": "string",
+            "description": "Official full name including bilingual form"
+          },
+          {
+            "name": "municipality_name_alt",
+            "type": "string",
+            "description": "Official name in the co-official secondary language"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "description": "True if active on 2026-12-01; False if dissolved, merged, or renumbered"
+          },
+          {
+            "name": "first_seen_year",
+            "type": "integer",
+            "description": "First year present in annual SITUAS snapshots (from 1948)"
+          },
+          {
+            "name": "last_seen_year",
+            "type": "integer",
+            "description": "Last year present in annual SITUAS snapshots (up to 2026)"
+          },
+          {
+            "name": "year_suppressed",
+            "type": "integer",
+            "description": "Year the code ceased to be active (null if active)"
+          },
+          {
+            "name": "suppression_reason",
+            "type": "string",
+            "description": "ISTAT variation type (e.g., ES-Estinzione, RN-Rinumerazione)"
+          },
+          {
+            "name": "absorbing_municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT code of the successor/absorbing municipality"
+          },
+          {
+            "name": "absorbing_municipality_name",
+            "type": "string",
+            "description": "Name of the successor/absorbing municipality"
+          },
+          {
+            "name": "region_id",
+            "type": "string",
+            "description": "2-digit ISTAT region code (01–20)"
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "Official ISTAT region name"
+          },
+          {
+            "name": "macro_region_code",
+            "type": "string",
+            "description": "ISTAT geographical macro-region code (1–5)"
+          },
+          {
+            "name": "macro_region",
+            "type": "string",
+            "description": "ISTAT geographical macro-region name"
+          },
+          {
+            "name": "uts_code",
+            "type": "string",
+            "description": "3-digit ISTAT supra-municipal territorial unit code (UTS)"
+          },
+          {
+            "name": "province_id",
+            "type": "string",
+            "description": "3-digit historical ISTAT province code"
+          },
+          {
+            "name": "province_name",
+            "type": "string",
+            "description": "Province, metropolitan city, or free municipal consortium name"
+          },
+          {
+            "name": "province_plate_number",
+            "type": "string",
+            "description": "Provincial vehicle plate code (e.g., PI, MI, RM)"
+          },
+          {
+            "name": "is_provincial_capital",
+            "type": "boolean",
+            "description": "True if provincial or metropolitan capital"
+          },
+          {
+            "name": "nuts1_code",
+            "type": "string",
+            "description": "Eurostat NUTS-1 (2024) code"
+          },
+          {
+            "name": "nuts2_code",
+            "type": "string",
+            "description": "Eurostat NUTS-2 (2024) code"
+          },
+          {
+            "name": "nuts3_code",
+            "type": "string",
+            "description": "Eurostat NUTS-3 (2024) code"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid latitude"
+          },
+          {
+            "name": "bbox_min_lon",
+            "type": "number",
+            "description": "Minimum WGS84 longitude of bounding box (West)"
+          },
+          {
+            "name": "bbox_min_lat",
+            "type": "number",
+            "description": "Minimum WGS84 latitude of bounding box (South)"
+          },
+          {
+            "name": "bbox_max_lon",
+            "type": "number",
+            "description": "Maximum WGS84 longitude of bounding box (East)"
+          },
+          {
+            "name": "bbox_max_lat",
+            "type": "number",
+            "description": "Maximum WGS84 latitude of bounding box (North)"
+          },
+          {
+            "name": "degurba_code",
+            "type": "string",
+            "description": "Eurostat DEGURBA code (1=Cities, 2=Towns/suburbs, 3=Rural)"
+          },
+          {
+            "name": "degurba_label",
+            "type": "string",
+            "description": "Eurostat DEGURBA classification label"
+          },
+          {
+            "name": "altimetric_zone_code",
+            "type": "string",
+            "description": "ISTAT altimetric zone code (1–5)"
+          },
+          {
+            "name": "altitude_m",
+            "type": "integer",
+            "description": "Elevation of the municipal center (meters a.s.l.)"
+          },
+          {
+            "name": "is_coastal",
+            "type": "boolean",
+            "description": "True if coastal municipality (COM_LIT=1)"
+          },
+          {
+            "name": "is_island",
+            "type": "boolean",
+            "description": "True if island municipality (COM_ISO=1)"
+          },
+          {
+            "name": "coastal_zone_code",
+            "type": "string",
+            "description": "Eurostat/ISTAT coastal zone code"
+          },
+          {
+            "name": "snai_code",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class (A–F)"
+          },
+          {
+            "name": "snai_label",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class description"
+          },
+          {
+            "name": "is_internal_area",
+            "type": "boolean",
+            "description": "True if classified as SNAI Inner Area (classes D, E, F)"
+          },
+          {
+            "name": "is_mountain_municipality",
+            "type": "boolean",
+            "description": "True if classified as mountain municipality (ZONE_MONTANE_2014=1)"
+          },
+          {
+            "name": "seismic_zone",
+            "type": "string",
+            "description": "Official DPC seismic risk zone (1–4)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Municipal surface area (km²)"
+          },
+          {
+            "name": "legal_population",
+            "type": "integer",
+            "description": "Legal population from latest Permanent Census"
+          },
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census reference year (2021)"
+          },
+          {
+            "name": "resident_population",
+            "type": "integer",
+            "description": "Resident population as of January 1, 2026"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Reference year of resident_population (2026)"
+          },
+          {
+            "name": "population_density_km2",
+            "type": "number",
+            "description": "Population density (2026 residents per km²)"
+          },
+          {
+            "name": "mean_age",
+            "type": "number",
+            "description": "Mean age of resident population on 2026-01-01 (years)"
+          },
+          {
+            "name": "aging_index",
+            "type": "number",
+            "description": "Aging index on 2026-01-01 (65+ per 100 residents aged 0–14)"
+          },
+          {
+            "name": "foreign_residents",
+            "type": "integer",
+            "description": "Foreign resident population on 2026-01-01"
+          },
+          {
+            "name": "foreign_residents_pct",
+            "type": "number",
+            "description": "Foreign residents share of 2026 resident population (%)"
+          },
+          {
+            "name": "irpef_year",
+            "type": "integer",
+            "description": "IRPEF release year (2024 filings, 2023 tax year)"
+          },
+          {
+            "name": "irpef_taxpayers",
+            "type": "integer",
+            "description": "Number of IRPEF taxpayers"
+          },
+          {
+            "name": "irpef_taxable_income_eur",
+            "type": "integer",
+            "description": "Total declared IRPEF taxable income (EUR)"
+          },
+          {
+            "name": "irpef_avg_income_eur",
+            "type": "number",
+            "description": "Mean IRPEF taxable income per taxpayer (EUR)"
+          },
+          {
+            "name": "schools_count",
+            "type": "integer",
+            "description": "Active public and private schools (all levels)"
+          },
+          {
+            "name": "high_schools_count",
+            "type": "integer",
+            "description": "Active upper secondary schools"
+          },
+          {
+            "name": "pharmacies_count",
+            "type": "integer",
+            "description": "Active pharmacies (validity open)"
+          },
+          {
+            "name": "parapharmacies_count",
+            "type": "integer",
+            "description": "Active parapharmacies (validity open)"
+          },
+          {
+            "name": "libraries_count",
+            "type": "integer",
+            "description": "Libraries in the National Library Registry (ICCU)"
+          },
+          {
+            "name": "road_accidents_2024",
+            "type": "integer",
+            "description": "Road traffic accidents with injuries (2024)"
+          },
+          {
+            "name": "road_accidents_injured_2024",
+            "type": "integer",
+            "description": "Injured persons in road traffic accidents (2024)"
+          },
+          {
+            "name": "road_accidents_deaths_2024",
+            "type": "integer",
+            "description": "Fatalities within 30 days in road traffic accidents (2024)"
+          },
+          {
+            "name": "streets_count",
+            "type": "integer",
+            "description": "Distinct official street names (odonimi)"
+          },
+          {
+            "name": "addresses_count",
+            "type": "integer",
+            "description": "Total geocoded civic house numbers"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "5-digit postal code (CAP)"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Official institutional HTTPS website URL"
+          },
+          {
+            "name": "pec",
+            "type": "string",
+            "description": "Official Certified Electronic Mail (PEC) address"
+          },
+          {
+            "name": "mayor_first_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner first name"
+          },
+          {
+            "name": "mayor_last_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner last name"
+          },
+          {
+            "name": "mayor_gender",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner gender (M/F)"
+          },
+          {
+            "name": "mayor_birth_date",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner birth date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_election_date",
+            "type": "string",
+            "description": "Election or appointment date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_party",
+            "type": "string",
+            "description": "Supporting electoral list, party, or coalition"
+          },
+          {
+            "name": "mayor_role",
+            "type": "string",
+            "description": "Office title (Sindaco, Commissario Straordinario, etc.)"
+          },
+          {
+            "name": "mayor_education_level",
+            "type": "string",
+            "description": "Declared educational attainment"
+          },
+          {
+            "name": "mayor_profession",
+            "type": "string",
+            "description": "Declared profession"
+          },
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata QID (https://www.wikidata.org/wiki/$1)"
+          },
+          {
+            "name": "wikipedia_it_pageid",
+            "type": "integer",
+            "description": "Italian Wikipedia curid (https://it.wikipedia.org/?curid=$1)"
+          },
+          {
+            "name": "coat_of_arms_pageid",
+            "type": "integer",
+            "description": "Wikimedia MediaWiki File curid for coat of arms"
+          },
+          {
+            "name": "coat_of_arms_wiki_site",
+            "type": "string",
+            "description": "Wikimedia site for coat_of_arms_pageid (commons | itwiki)"
+          },
+          {
+            "name": "phone_prefix",
+            "type": "string",
+            "description": "Local landline dialing prefix (e.g., 050)"
+          },
+          {
+            "name": "patron_saint",
+            "type": "string",
+            "description": "Patron saint of the municipality (Italian label)"
+          }
+        ],
+        "primaryKey": [
+          "municipality_id"
+        ]
+      }
+    },
+    {
+      "name": "comuni-history-parquet",
+      "path": "data/comuni_history.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "encoding": "utf-8",
+      "bytes": 2149798,
+      "hash": "sha256:5a3438f886a6befadfe7d5a18a720ece4c2a882816d8cc4aa6e5723d40a14252",
+      "schema": {
+        "fields": [
+          {
+            "name": "municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT municipality code (primary key)"
+          },
+          {
+            "name": "municipality_cadastral_code",
+            "type": "string",
+            "description": "4-character Belfiore cadastral code"
+          },
+          {
+            "name": "tax_code",
+            "type": "string",
+            "description": "11-digit municipal tax code (Codice Fiscale)"
+          },
+          {
+            "name": "ipa_code",
+            "type": "string",
+            "description": "AgID IPA entity code (e.g., c_g702)"
+          },
+          {
+            "name": "municipality_name",
+            "type": "string",
+            "description": "Official Italian municipality name"
+          },
+          {
+            "name": "municipality_name_full",
+            "type": "string",
+            "description": "Official full name including bilingual form"
+          },
+          {
+            "name": "municipality_name_alt",
+            "type": "string",
+            "description": "Official name in the co-official secondary language"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "description": "True if active on 2026-12-01; False if dissolved, merged, or renumbered"
+          },
+          {
+            "name": "first_seen_year",
+            "type": "integer",
+            "description": "First year present in annual SITUAS snapshots (from 1948)"
+          },
+          {
+            "name": "last_seen_year",
+            "type": "integer",
+            "description": "Last year present in annual SITUAS snapshots (up to 2026)"
+          },
+          {
+            "name": "year_suppressed",
+            "type": "integer",
+            "description": "Year the code ceased to be active (null if active)"
+          },
+          {
+            "name": "suppression_reason",
+            "type": "string",
+            "description": "ISTAT variation type (e.g., ES-Estinzione, RN-Rinumerazione)"
+          },
+          {
+            "name": "absorbing_municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT code of the successor/absorbing municipality"
+          },
+          {
+            "name": "absorbing_municipality_name",
+            "type": "string",
+            "description": "Name of the successor/absorbing municipality"
+          },
+          {
+            "name": "region_id",
+            "type": "string",
+            "description": "2-digit ISTAT region code (01–20)"
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "Official ISTAT region name"
+          },
+          {
+            "name": "macro_region_code",
+            "type": "string",
+            "description": "ISTAT geographical macro-region code (1–5)"
+          },
+          {
+            "name": "macro_region",
+            "type": "string",
+            "description": "ISTAT geographical macro-region name"
+          },
+          {
+            "name": "uts_code",
+            "type": "string",
+            "description": "3-digit ISTAT supra-municipal territorial unit code (UTS)"
+          },
+          {
+            "name": "province_id",
+            "type": "string",
+            "description": "3-digit historical ISTAT province code"
+          },
+          {
+            "name": "province_name",
+            "type": "string",
+            "description": "Province, metropolitan city, or free municipal consortium name"
+          },
+          {
+            "name": "province_plate_number",
+            "type": "string",
+            "description": "Provincial vehicle plate code (e.g., PI, MI, RM)"
+          },
+          {
+            "name": "is_provincial_capital",
+            "type": "boolean",
+            "description": "True if provincial or metropolitan capital"
+          },
+          {
+            "name": "nuts1_code",
+            "type": "string",
+            "description": "Eurostat NUTS-1 (2024) code"
+          },
+          {
+            "name": "nuts2_code",
+            "type": "string",
+            "description": "Eurostat NUTS-2 (2024) code"
+          },
+          {
+            "name": "nuts3_code",
+            "type": "string",
+            "description": "Eurostat NUTS-3 (2024) code"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid latitude"
+          },
+          {
+            "name": "bbox_min_lon",
+            "type": "number",
+            "description": "Minimum WGS84 longitude of bounding box (West)"
+          },
+          {
+            "name": "bbox_min_lat",
+            "type": "number",
+            "description": "Minimum WGS84 latitude of bounding box (South)"
+          },
+          {
+            "name": "bbox_max_lon",
+            "type": "number",
+            "description": "Maximum WGS84 longitude of bounding box (East)"
+          },
+          {
+            "name": "bbox_max_lat",
+            "type": "number",
+            "description": "Maximum WGS84 latitude of bounding box (North)"
+          },
+          {
+            "name": "degurba_code",
+            "type": "string",
+            "description": "Eurostat DEGURBA code (1=Cities, 2=Towns/suburbs, 3=Rural)"
+          },
+          {
+            "name": "degurba_label",
+            "type": "string",
+            "description": "Eurostat DEGURBA classification label"
+          },
+          {
+            "name": "altimetric_zone_code",
+            "type": "string",
+            "description": "ISTAT altimetric zone code (1–5)"
+          },
+          {
+            "name": "altitude_m",
+            "type": "integer",
+            "description": "Elevation of the municipal center (meters a.s.l.)"
+          },
+          {
+            "name": "is_coastal",
+            "type": "boolean",
+            "description": "True if coastal municipality (COM_LIT=1)"
+          },
+          {
+            "name": "is_island",
+            "type": "boolean",
+            "description": "True if island municipality (COM_ISO=1)"
+          },
+          {
+            "name": "coastal_zone_code",
+            "type": "string",
+            "description": "Eurostat/ISTAT coastal zone code"
+          },
+          {
+            "name": "snai_code",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class (A–F)"
+          },
+          {
+            "name": "snai_label",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class description"
+          },
+          {
+            "name": "is_internal_area",
+            "type": "boolean",
+            "description": "True if classified as SNAI Inner Area (classes D, E, F)"
+          },
+          {
+            "name": "is_mountain_municipality",
+            "type": "boolean",
+            "description": "True if classified as mountain municipality (ZONE_MONTANE_2014=1)"
+          },
+          {
+            "name": "seismic_zone",
+            "type": "string",
+            "description": "Official DPC seismic risk zone (1–4)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Municipal surface area (km²)"
+          },
+          {
+            "name": "legal_population",
+            "type": "integer",
+            "description": "Legal population from latest Permanent Census"
+          },
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census reference year (2021)"
+          },
+          {
+            "name": "resident_population",
+            "type": "integer",
+            "description": "Resident population as of January 1, 2026"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Reference year of resident_population (2026)"
+          },
+          {
+            "name": "population_density_km2",
+            "type": "number",
+            "description": "Population density (2026 residents per km²)"
+          },
+          {
+            "name": "mean_age",
+            "type": "number",
+            "description": "Mean age of resident population on 2026-01-01 (years)"
+          },
+          {
+            "name": "aging_index",
+            "type": "number",
+            "description": "Aging index on 2026-01-01 (65+ per 100 residents aged 0–14)"
+          },
+          {
+            "name": "foreign_residents",
+            "type": "integer",
+            "description": "Foreign resident population on 2026-01-01"
+          },
+          {
+            "name": "foreign_residents_pct",
+            "type": "number",
+            "description": "Foreign residents share of 2026 resident population (%)"
+          },
+          {
+            "name": "irpef_year",
+            "type": "integer",
+            "description": "IRPEF release year (2024 filings, 2023 tax year)"
+          },
+          {
+            "name": "irpef_taxpayers",
+            "type": "integer",
+            "description": "Number of IRPEF taxpayers"
+          },
+          {
+            "name": "irpef_taxable_income_eur",
+            "type": "integer",
+            "description": "Total declared IRPEF taxable income (EUR)"
+          },
+          {
+            "name": "irpef_avg_income_eur",
+            "type": "number",
+            "description": "Mean IRPEF taxable income per taxpayer (EUR)"
+          },
+          {
+            "name": "schools_count",
+            "type": "integer",
+            "description": "Active public and private schools (all levels)"
+          },
+          {
+            "name": "high_schools_count",
+            "type": "integer",
+            "description": "Active upper secondary schools"
+          },
+          {
+            "name": "pharmacies_count",
+            "type": "integer",
+            "description": "Active pharmacies (validity open)"
+          },
+          {
+            "name": "parapharmacies_count",
+            "type": "integer",
+            "description": "Active parapharmacies (validity open)"
+          },
+          {
+            "name": "libraries_count",
+            "type": "integer",
+            "description": "Libraries in the National Library Registry (ICCU)"
+          },
+          {
+            "name": "road_accidents_2024",
+            "type": "integer",
+            "description": "Road traffic accidents with injuries (2024)"
+          },
+          {
+            "name": "road_accidents_injured_2024",
+            "type": "integer",
+            "description": "Injured persons in road traffic accidents (2024)"
+          },
+          {
+            "name": "road_accidents_deaths_2024",
+            "type": "integer",
+            "description": "Fatalities within 30 days in road traffic accidents (2024)"
+          },
+          {
+            "name": "streets_count",
+            "type": "integer",
+            "description": "Distinct official street names (odonimi)"
+          },
+          {
+            "name": "addresses_count",
+            "type": "integer",
+            "description": "Total geocoded civic house numbers"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "5-digit postal code (CAP)"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Official institutional HTTPS website URL"
+          },
+          {
+            "name": "pec",
+            "type": "string",
+            "description": "Official Certified Electronic Mail (PEC) address"
+          },
+          {
+            "name": "mayor_first_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner first name"
+          },
+          {
+            "name": "mayor_last_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner last name"
+          },
+          {
+            "name": "mayor_gender",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner gender (M/F)"
+          },
+          {
+            "name": "mayor_birth_date",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner birth date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_election_date",
+            "type": "string",
+            "description": "Election or appointment date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_party",
+            "type": "string",
+            "description": "Supporting electoral list, party, or coalition"
+          },
+          {
+            "name": "mayor_role",
+            "type": "string",
+            "description": "Office title (Sindaco, Commissario Straordinario, etc.)"
+          },
+          {
+            "name": "mayor_education_level",
+            "type": "string",
+            "description": "Declared educational attainment"
+          },
+          {
+            "name": "mayor_profession",
+            "type": "string",
+            "description": "Declared profession"
+          }
+        ],
+        "primaryKey": [
+          "municipality_id"
+        ]
+      }
+    },
+    {
+      "name": "comuni-history-enriched-parquet",
+      "path": "data/comuni_history_enriched.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "encoding": "utf-8",
+      "bytes": 2374328,
+      "hash": "sha256:4130601e326b8f50a7f3280ae4c678b44146cb07d4b5d14589e756d9c094b87a",
+      "schema": {
+        "fields": [
+          {
+            "name": "municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT municipality code (primary key)"
+          },
+          {
+            "name": "municipality_cadastral_code",
+            "type": "string",
+            "description": "4-character Belfiore cadastral code"
+          },
+          {
+            "name": "tax_code",
+            "type": "string",
+            "description": "11-digit municipal tax code (Codice Fiscale)"
+          },
+          {
+            "name": "ipa_code",
+            "type": "string",
+            "description": "AgID IPA entity code (e.g., c_g702)"
+          },
+          {
+            "name": "municipality_name",
+            "type": "string",
+            "description": "Official Italian municipality name"
+          },
+          {
+            "name": "municipality_name_full",
+            "type": "string",
+            "description": "Official full name including bilingual form"
+          },
+          {
+            "name": "municipality_name_alt",
+            "type": "string",
+            "description": "Official name in the co-official secondary language"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "description": "True if active on 2026-12-01; False if dissolved, merged, or renumbered"
+          },
+          {
+            "name": "first_seen_year",
+            "type": "integer",
+            "description": "First year present in annual SITUAS snapshots (from 1948)"
+          },
+          {
+            "name": "last_seen_year",
+            "type": "integer",
+            "description": "Last year present in annual SITUAS snapshots (up to 2026)"
+          },
+          {
+            "name": "year_suppressed",
+            "type": "integer",
+            "description": "Year the code ceased to be active (null if active)"
+          },
+          {
+            "name": "suppression_reason",
+            "type": "string",
+            "description": "ISTAT variation type (e.g., ES-Estinzione, RN-Rinumerazione)"
+          },
+          {
+            "name": "absorbing_municipality_id",
+            "type": "string",
+            "description": "6-digit ISTAT code of the successor/absorbing municipality"
+          },
+          {
+            "name": "absorbing_municipality_name",
+            "type": "string",
+            "description": "Name of the successor/absorbing municipality"
+          },
+          {
+            "name": "region_id",
+            "type": "string",
+            "description": "2-digit ISTAT region code (01–20)"
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "Official ISTAT region name"
+          },
+          {
+            "name": "macro_region_code",
+            "type": "string",
+            "description": "ISTAT geographical macro-region code (1–5)"
+          },
+          {
+            "name": "macro_region",
+            "type": "string",
+            "description": "ISTAT geographical macro-region name"
+          },
+          {
+            "name": "uts_code",
+            "type": "string",
+            "description": "3-digit ISTAT supra-municipal territorial unit code (UTS)"
+          },
+          {
+            "name": "province_id",
+            "type": "string",
+            "description": "3-digit historical ISTAT province code"
+          },
+          {
+            "name": "province_name",
+            "type": "string",
+            "description": "Province, metropolitan city, or free municipal consortium name"
+          },
+          {
+            "name": "province_plate_number",
+            "type": "string",
+            "description": "Provincial vehicle plate code (e.g., PI, MI, RM)"
+          },
+          {
+            "name": "is_provincial_capital",
+            "type": "boolean",
+            "description": "True if provincial or metropolitan capital"
+          },
+          {
+            "name": "nuts1_code",
+            "type": "string",
+            "description": "Eurostat NUTS-1 (2024) code"
+          },
+          {
+            "name": "nuts2_code",
+            "type": "string",
+            "description": "Eurostat NUTS-2 (2024) code"
+          },
+          {
+            "name": "nuts3_code",
+            "type": "string",
+            "description": "Eurostat NUTS-3 (2024) code"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS84 polygon centroid latitude"
+          },
+          {
+            "name": "bbox_min_lon",
+            "type": "number",
+            "description": "Minimum WGS84 longitude of bounding box (West)"
+          },
+          {
+            "name": "bbox_min_lat",
+            "type": "number",
+            "description": "Minimum WGS84 latitude of bounding box (South)"
+          },
+          {
+            "name": "bbox_max_lon",
+            "type": "number",
+            "description": "Maximum WGS84 longitude of bounding box (East)"
+          },
+          {
+            "name": "bbox_max_lat",
+            "type": "number",
+            "description": "Maximum WGS84 latitude of bounding box (North)"
+          },
+          {
+            "name": "degurba_code",
+            "type": "string",
+            "description": "Eurostat DEGURBA code (1=Cities, 2=Towns/suburbs, 3=Rural)"
+          },
+          {
+            "name": "degurba_label",
+            "type": "string",
+            "description": "Eurostat DEGURBA classification label"
+          },
+          {
+            "name": "altimetric_zone_code",
+            "type": "string",
+            "description": "ISTAT altimetric zone code (1–5)"
+          },
+          {
+            "name": "altitude_m",
+            "type": "integer",
+            "description": "Elevation of the municipal center (meters a.s.l.)"
+          },
+          {
+            "name": "is_coastal",
+            "type": "boolean",
+            "description": "True if coastal municipality (COM_LIT=1)"
+          },
+          {
+            "name": "is_island",
+            "type": "boolean",
+            "description": "True if island municipality (COM_ISO=1)"
+          },
+          {
+            "name": "coastal_zone_code",
+            "type": "string",
+            "description": "Eurostat/ISTAT coastal zone code"
+          },
+          {
+            "name": "snai_code",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class (A–F)"
+          },
+          {
+            "name": "snai_label",
+            "type": "string",
+            "description": "SNAI 2020 Inner Areas class description"
+          },
+          {
+            "name": "is_internal_area",
+            "type": "boolean",
+            "description": "True if classified as SNAI Inner Area (classes D, E, F)"
+          },
+          {
+            "name": "is_mountain_municipality",
+            "type": "boolean",
+            "description": "True if classified as mountain municipality (ZONE_MONTANE_2014=1)"
+          },
+          {
+            "name": "seismic_zone",
+            "type": "string",
+            "description": "Official DPC seismic risk zone (1–4)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Municipal surface area (km²)"
+          },
+          {
+            "name": "legal_population",
+            "type": "integer",
+            "description": "Legal population from latest Permanent Census"
+          },
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census reference year (2021)"
+          },
+          {
+            "name": "resident_population",
+            "type": "integer",
+            "description": "Resident population as of January 1, 2026"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Reference year of resident_population (2026)"
+          },
+          {
+            "name": "population_density_km2",
+            "type": "number",
+            "description": "Population density (2026 residents per km²)"
+          },
+          {
+            "name": "mean_age",
+            "type": "number",
+            "description": "Mean age of resident population on 2026-01-01 (years)"
+          },
+          {
+            "name": "aging_index",
+            "type": "number",
+            "description": "Aging index on 2026-01-01 (65+ per 100 residents aged 0–14)"
+          },
+          {
+            "name": "foreign_residents",
+            "type": "integer",
+            "description": "Foreign resident population on 2026-01-01"
+          },
+          {
+            "name": "foreign_residents_pct",
+            "type": "number",
+            "description": "Foreign residents share of 2026 resident population (%)"
+          },
+          {
+            "name": "irpef_year",
+            "type": "integer",
+            "description": "IRPEF release year (2024 filings, 2023 tax year)"
+          },
+          {
+            "name": "irpef_taxpayers",
+            "type": "integer",
+            "description": "Number of IRPEF taxpayers"
+          },
+          {
+            "name": "irpef_taxable_income_eur",
+            "type": "integer",
+            "description": "Total declared IRPEF taxable income (EUR)"
+          },
+          {
+            "name": "irpef_avg_income_eur",
+            "type": "number",
+            "description": "Mean IRPEF taxable income per taxpayer (EUR)"
+          },
+          {
+            "name": "schools_count",
+            "type": "integer",
+            "description": "Active public and private schools (all levels)"
+          },
+          {
+            "name": "high_schools_count",
+            "type": "integer",
+            "description": "Active upper secondary schools"
+          },
+          {
+            "name": "pharmacies_count",
+            "type": "integer",
+            "description": "Active pharmacies (validity open)"
+          },
+          {
+            "name": "parapharmacies_count",
+            "type": "integer",
+            "description": "Active parapharmacies (validity open)"
+          },
+          {
+            "name": "libraries_count",
+            "type": "integer",
+            "description": "Libraries in the National Library Registry (ICCU)"
+          },
+          {
+            "name": "road_accidents_2024",
+            "type": "integer",
+            "description": "Road traffic accidents with injuries (2024)"
+          },
+          {
+            "name": "road_accidents_injured_2024",
+            "type": "integer",
+            "description": "Injured persons in road traffic accidents (2024)"
+          },
+          {
+            "name": "road_accidents_deaths_2024",
+            "type": "integer",
+            "description": "Fatalities within 30 days in road traffic accidents (2024)"
+          },
+          {
+            "name": "streets_count",
+            "type": "integer",
+            "description": "Distinct official street names (odonimi)"
+          },
+          {
+            "name": "addresses_count",
+            "type": "integer",
+            "description": "Total geocoded civic house numbers"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "5-digit postal code (CAP)"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Official institutional HTTPS website URL"
+          },
+          {
+            "name": "pec",
+            "type": "string",
+            "description": "Official Certified Electronic Mail (PEC) address"
+          },
+          {
+            "name": "mayor_first_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner first name"
+          },
+          {
+            "name": "mayor_last_name",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner last name"
+          },
+          {
+            "name": "mayor_gender",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner gender (M/F)"
+          },
+          {
+            "name": "mayor_birth_date",
+            "type": "string",
+            "description": "Incumbent Mayor or Commissioner birth date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_election_date",
+            "type": "string",
+            "description": "Election or appointment date (YYYY-MM-DD)"
+          },
+          {
+            "name": "mayor_party",
+            "type": "string",
+            "description": "Supporting electoral list, party, or coalition"
+          },
+          {
+            "name": "mayor_role",
+            "type": "string",
+            "description": "Office title (Sindaco, Commissario Straordinario, etc.)"
+          },
+          {
+            "name": "mayor_education_level",
+            "type": "string",
+            "description": "Declared educational attainment"
+          },
+          {
+            "name": "mayor_profession",
+            "type": "string",
+            "description": "Declared profession"
+          },
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata QID (https://www.wikidata.org/wiki/$1)"
+          },
+          {
+            "name": "wikipedia_it_pageid",
+            "type": "integer",
+            "description": "Italian Wikipedia curid (https://it.wikipedia.org/?curid=$1)"
+          },
+          {
+            "name": "coat_of_arms_pageid",
+            "type": "integer",
+            "description": "Wikimedia MediaWiki File curid for coat of arms"
+          },
+          {
+            "name": "coat_of_arms_wiki_site",
+            "type": "string",
+            "description": "Wikimedia site for coat_of_arms_pageid (commons | itwiki)"
+          },
+          {
+            "name": "phone_prefix",
+            "type": "string",
+            "description": "Local landline dialing prefix (e.g., 050)"
+          },
+          {
+            "name": "patron_saint",
+            "type": "string",
+            "description": "Patron saint of the municipality (Italian label)"
+          }
+        ],
+        "primaryKey": [
+          "municipality_id"
+        ]
+      }
+    }
+  ]
+}

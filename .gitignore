@@ -1,0 +1,44 @@
+# OS & Editors
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python, Packaging & Tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environment & Logs
+.env
+.env.*
+*.log
+
+# Internal build & update scripts and local working caches (not published)
+scripts/
+.work/
+data/raw/
+data/cleaned/
+**/data/raw/
+**/data/cleaned/
+**/*_cache.json
+*.part
+*.tmp
+*.bak
+*.duckdb.tmp
+*.duckdb.wal

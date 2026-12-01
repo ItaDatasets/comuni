@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Comuni"
+abstract: "Dataset of Italian municipalities (1948–2026) integrating official Italian public administration registries (ISTAT, MEF, Ministero dell'Interno DAIT, MIM, Ministero della Salute, Dipartimento della Protezione Civile, MiC ICCU, AgID, IPA, Agenzia delle Entrate, ANNCSU) and canonical open identifiers."
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: Malay
+    given-names: Lyubomyr
+repository-code: "https://github.com/itadatasets/comuni"
+url: "https://github.com/itadatasets/comuni"
+license: CC-BY-4.0
+version: "2026.12.0"
+date-released: "2026-12-01"
+keywords:
+  - italy
+  - comuni
+  - italian-municipalities
+  - istat
+  - nuts
+  - public-administration
+  - demographics
+  - geospatial
+  - open-data
+  - parquet
+  - csv

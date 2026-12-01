@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "itadatasets-comuni"
+version = "2026.12.0"
+description = "Dataset of Italian municipalities (1948–2026) integrating official Italian public administration registries (ISTAT, MEF, Ministero dell'Interno DAIT, MIM, Ministero della Salute, Dipartimento della Protezione Civile, MiC ICCU, AgID, IPA, Agenzia delle Entrate, ANNCSU) and canonical open identifiers."
+readme = "README.md"
+license = { text = "MIT (code) / CC-BY-4.0 (data)" }
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=2.0",
+  "pyarrow>=14.0",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
